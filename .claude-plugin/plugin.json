@@ -1,0 +1,13 @@
+{
+  "name": "design-poster",
+  "version": "1.0.0",
+  "description": "Design print-ready posters (academic, conference, capstone/thesis, showcase; A0-A2): brief, concept, layout, type sizes, colour, figures, QR codes, pre-print checks and print spec, with Figma build notes.",
+  "author": {
+    "name": "trhlow",
+    "url": "https://github.com/trhlow"
+  },
+  "homepage": "https://github.com/trhlow/design-poster",
+  "repository": "https://github.com/trhlow/design-poster",
+  "license": "MIT",
+  "keywords": ["poster", "design", "academic-poster", "print", "figma", "qr-code", "vietnamese", "do-an"]
+}

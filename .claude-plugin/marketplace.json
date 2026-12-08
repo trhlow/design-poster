@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "design-poster",
+  "description": "Design professional printed posters, from brief to print-ready file.",
+  "owner": {
+    "name": "trhlow",
+    "url": "https://github.com/trhlow"
+  },
+  "plugins": [
+    {
+      "name": "design-poster",
+      "description": "One skill: design-poster (academic, capstone and showcase posters, A0-A2, with a QR generator that proves the code decodes).",
+      "source": "./",
+      "category": "design"
+    }
+  ]
+}
